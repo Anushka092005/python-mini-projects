@@ -70,7 +70,3 @@ This repository was created to:
 Created by a Computer Science student passionate about software development, problem-solving, and building real-world projects.
 
 ---
-
-## 🌐 Live Demo (optional)
-If GitHub Pages is enabled:
-`https://yourusername.github.io/mini-projects`
